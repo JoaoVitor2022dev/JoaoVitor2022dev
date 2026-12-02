@@ -27,5 +27,5 @@ Venha conhecer algumas das minhas automações e dashboards de dados e veja como
 # My Technology
 
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=python,mysql,git,postgres,docker,postman,vscode,github&perline=9" />
+    <img src="https://skillicons.dev/icons?i=linkedin,instagram,python,mysql,postgres,aws,docker,postman,git,github,vscode,linux,bash,scala,regex,cassandra,redis,terraform,ansible,githubactions,jenkins,ubuntu,fastapi,selenium,sentry&perline=9" />
 </p>
